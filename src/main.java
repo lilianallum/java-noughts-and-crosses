@@ -1,7 +1,7 @@
 import java.util.Random;
 import java.util.Scanner;
 
-public class main {
+public class Main {
     static Scanner scan = new Scanner(System.in);
     static char nought = 'O';
     static char cross = 'X';
